@@ -8,7 +8,7 @@ University of California, Merced · Emphasis: Ecology and Ecosystem Science\
 :::
 
 ::: cv-entry
-**B.S., Environmental Engineering**, *magna cum laude* [2021]{.cv-date}\
+**B.S., Environmental Engineering** [2021]{.cv-date}\
 University of California, Merced
 :::
 
